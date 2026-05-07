@@ -1,0 +1,63 @@
+.tree-flow-container {
+  width: 100vw;
+  height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.35), transparent 42%),
+    linear-gradient(180deg, rgba(255, 248, 239, 0.3), rgba(225, 206, 180, 0.22));
+}
+
+.tree-flow__panel { margin: 16px; }
+.tree-flow__panel--search { z-index: 10; }
+.tree-flow__panel--controls { z-index: 10; }
+
+/* Controls override */
+.tree-flow__controls {
+  background: var(--bg-surface) !important;
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--border-strong) !important;
+  border-radius: 16px !important;
+  box-shadow: var(--shadow-soft) !important;
+  overflow: hidden;
+}
+.tree-flow__controls button {
+  background: transparent !important;
+  border-bottom: 1px solid var(--border-soft) !important;
+  color: var(--text-secondary) !important;
+  width: 36px !important;
+  height: 36px !important;
+  transition: all 0.15s ease;
+}
+.tree-flow__controls button:hover {
+  background: var(--accent-soft) !important;
+  color: var(--accent-strong) !important;
+}
+.tree-flow__controls button svg { fill: currentColor !important; }
+.tree-flow__controls button path { fill: currentColor !important; }
+
+/* MiniMap override */
+.tree-flow__minimap {
+  background: var(--bg-surface) !important;
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--border-strong) !important;
+  border-radius: 16px !important;
+  box-shadow: var(--shadow-soft) !important;
+  overflow: hidden;
+}
+
+/* Edges */
+.react-flow__edge-path { stroke: var(--edge) !important; stroke-width: 2.25 !important; }
+.react-flow__edge:hover .react-flow__edge-path { stroke: var(--edge-hover) !important; stroke-width: 2.75 !important; }
+
+/* Selection */
+.react-flow__selection {
+  background: rgba(201, 108, 56, 0.08) !important;
+  border: 1px solid rgba(201, 108, 56, 0.35) !important;
+}
+
+/* Remove default node bg */
+.react-flow__node {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}

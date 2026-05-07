@@ -1,0 +1,44 @@
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-surface-strong);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--border-strong);
+  border-radius: 16px;
+  padding: 10px 14px;
+  min-width: 240px;
+  transition: all 0.25s ease;
+  box-shadow: var(--shadow-soft);
+}
+.search-bar--focused {
+  border-color: rgba(201, 108, 56, 0.5);
+  box-shadow: var(--shadow-soft), 0 0 0 4px var(--focus-ring);
+}
+.search-bar__icon { color: var(--text-muted); display: flex; align-items: center; flex-shrink: 0; }
+.search-bar--focused .search-bar__icon { color: var(--accent); }
+.search-bar__input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-primary);
+  font-size: 13px;
+  font-family: 'Segoe UI', 'Trebuchet MS', sans-serif;
+  flex: 1;
+  min-width: 0;
+}
+.search-bar__input::placeholder { color: var(--text-muted); }
+.search-bar__meta { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.search-bar__count { font-size: 11px; color: var(--text-secondary); font-weight: 600; white-space: nowrap; }
+.search-bar__clear {
+  background: rgba(133, 101, 74, 0.08);
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  transition: all 0.15s ease;
+}
+.search-bar__clear:hover { background: var(--accent-soft); color: var(--accent-strong); }
